@@ -1,0 +1,6 @@
+{
+  "name": "Theropoda Archive — Bảo tàng Khủng long Ăn thịt · 遠古肉食恐龍圖鑑",
+  "description": "Danh mục bảo tàng cổ sinh học song ngữ Việt – Trung phồn thể về các loài khủng long ăn thịt thời cổ đại.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
